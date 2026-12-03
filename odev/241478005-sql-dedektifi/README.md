@@ -35,7 +35,7 @@ Golden sette 27 Türkçe soru bulunur: normal, sınır, adversarial ve tekrar t�
 
 ## Demo
 
-Gerçek demo videosu: [SQL Dedektifi Demo](https://youtu.be/l3LGDOP0IdI)
+Gerçek demo videosu: [SQL Dedektifi Demo](https://youtu.be/vATYxEOBVCU)
 
 Videoda normal SQL sorusu, bekleme ve yanıt klibi geçişi, belirsiz soru, prompt-injection fallback'i ve yerel test sonuçları gösterilir.
 
